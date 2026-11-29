@@ -1,10 +1,9 @@
 {
-  "actualizado": "2026-11-28T21:55-03:00",
+  "actualizado": "2026-11-29T00:53-03:00",
   "fuentes": {
     "Songkick Buenos Aires": {
-      "ok": false,
-      "cantidad": 14,
-      "error": "HTTP 406"
+      "ok": true,
+      "cantidad": 55
     },
     "Songkick Rock": {
       "ok": false,
@@ -13,51 +12,21 @@
     },
     "Songkick Latin": {
       "ok": false,
-      "cantidad": 0,
+      "cantidad": 21,
       "error": "HTTP 406"
     },
     "Songkick Movistar Arena": {
       "ok": false,
-      "cantidad": 8,
+      "cantidad": 0,
       "error": "HTTP 406"
     },
     "Fútbol (notas de prensa)": {
       "ok": true,
       "cantidad": 2,
-      "notas_leidas": 12
+      "notas_leidas": 11
     }
   },
   "eventos": [
-    {
-      "tipo": "futbol",
-      "titulo": "Vélez Sarsfield vs Independiente",
-      "fecha": "2026-11-28",
-      "hora": "20:00",
-      "salida_estimada": "22:00",
-      "lugar": "José Amalfitani",
-      "direccion": "Av. Juan B. Justo 9200, Liniers",
-      "capacidad": 49000,
-      "importancia": "Crítica",
-      "fuente": "tn.com.ar",
-      "url": "https://tn.com.ar/deportes/futbol/2026/11/25/el-torneo-clausura-entra-en-su-etapa-decisiva-se-confirmo-el-cuadro-y-el-cronograma-de-partidos-de-los-cuartos-de-final/",
-      "local": "Vélez Sarsfield",
-      "visitante": "Independiente",
-      "coincidencias": 4
-    },
-    {
-      "tipo": "recital",
-      "titulo": "God Save The Queen @ Teatro Gran Rex",
-      "fecha": "2026-11-28",
-      "hora": "20:30",
-      "salida_estimada": "23:15",
-      "lugar": "Teatro Gran Rex",
-      "direccion": "Av. Corrientes 857, San Nicolás",
-      "capacidad": 3300,
-      "importancia": "Media",
-      "fuente": "Songkick Buenos Aires",
-      "url": "https://www.songkick.com/es/concerts/43191071-god-save-the-queen-at-teatro-gran-rex?utm_medium=organic&utm_source=microformat",
-      "artista": "God Save The Queen"
-    },
     {
       "tipo": "futbol",
       "titulo": "Boca Juniors vs Gimnasia",
