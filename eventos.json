@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-11-29T22:01-03:00",
+  "actualizado": "2026-11-30T01:03-03:00",
   "fuentes": {
     "Songkick Buenos Aires": {
       "ok": false,
@@ -27,22 +27,5 @@
       "notas_leidas": 10
     }
   },
-  "eventos": [
-    {
-      "tipo": "futbol",
-      "titulo": "Boca Juniors vs Gimnasia",
-      "fecha": "2026-11-29",
-      "hora": "20:30",
-      "salida_estimada": "22:30",
-      "lugar": "La Bombonera",
-      "direccion": "Brandsen 805, La Boca",
-      "capacidad": 57000,
-      "importancia": "Crítica",
-      "fuente": "tn.com.ar",
-      "url": "https://tn.com.ar/deportes/futbol/2026/11/25/el-torneo-clausura-entra-en-su-etapa-decisiva-se-confirmo-el-cuadro-y-el-cronograma-de-partidos-de-los-cuartos-de-final/",
-      "local": "Boca Juniors",
-      "visitante": "Gimnasia",
-      "coincidencias": 3
-    }
-  ]
+  "eventos": []
 }
