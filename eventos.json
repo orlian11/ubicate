@@ -1,19 +1,19 @@
 {
-  "actualizado": "2026-12-02T11:58-03:00",
+  "actualizado": "2026-12-03T14:11-03:00",
   "fuentes": {
     "Songkick Buenos Aires": {
       "ok": false,
-      "cantidad": 12,
+      "cantidad": 10,
       "error": "HTTP 406"
     },
     "Songkick Rock": {
       "ok": false,
-      "cantidad": 0,
+      "cantidad": 21,
       "error": "HTTP 406"
     },
     "Songkick Latin": {
       "ok": false,
-      "cantidad": 21,
+      "cantidad": 0,
       "error": "HTTP 406"
     },
     "Songkick Movistar Arena": {
@@ -24,38 +24,10 @@
     "Fútbol (notas de prensa)": {
       "ok": true,
       "cantidad": 3,
-      "notas_leidas": 13
+      "notas_leidas": 11
     }
   },
   "eventos": [
-    {
-      "tipo": "recital",
-      "titulo": "Omar Courtz @ Movistar Arena",
-      "fecha": "2026-12-02",
-      "hora": "19:00",
-      "salida_estimada": "21:45",
-      "lugar": "Movistar Arena",
-      "direccion": "Humboldt 450, Villa Crespo",
-      "capacidad": 15000,
-      "importancia": "Alta",
-      "fuente": "Songkick Buenos Aires",
-      "url": "https://www.songkick.com/es/concerts/43420780-omar-courtz-at-movistar-arena?utm_medium=organic&utm_source=microformat",
-      "artista": "Omar Courtz"
-    },
-    {
-      "tipo": "recital",
-      "titulo": "Nedim Jahic @ Movistar Arena",
-      "fecha": "2026-12-02",
-      "hora": null,
-      "salida_estimada": null,
-      "lugar": "Movistar Arena",
-      "direccion": "Humboldt 450, Villa Crespo",
-      "capacidad": 15000,
-      "importancia": "Alta",
-      "fuente": "Songkick Buenos Aires",
-      "url": "https://www.songkick.com/es/concerts/43547003-nedim-jahic-at-movistar-arena?utm_medium=organic&utm_source=microformat",
-      "artista": "Nedim Jahic"
-    },
     {
       "tipo": "recital",
       "titulo": "Omar Courtz @ Movistar Arena",
@@ -108,8 +80,8 @@
       "direccion": "Av. Pres. Figueroa Alcorta 7597, Núñez",
       "capacidad": 85000,
       "importancia": "Crítica",
-      "fuente": "tn.com.ar",
-      "url": "https://tn.com.ar/deportes/futbol/2026/12/01/la-liga-profesional-confirmo-los-dias-y-horarios-de-las-semifinales-del-torneo-clausura/",
+      "fuente": "diariopopular.com.ar",
+      "url": "https://www.diariopopular.com.ar/futbol/la-liga-profesional-confirmo-los-dias-horarios-y-arbitros-las-semifinales-del-clausura-n931978",
       "local": "River Plate",
       "visitante": "Independiente",
       "coincidencias": 3
@@ -169,6 +141,34 @@
       "fuente": "Songkick Buenos Aires",
       "url": "https://www.songkick.com/es/concerts/43257707-angela-torres-at-movistar-arena?utm_medium=organic&utm_source=microformat",
       "artista": "Angela Torres"
+    },
+    {
+      "tipo": "recital",
+      "titulo": "Maná @ Estadio River Plate",
+      "fecha": "2026-12-10",
+      "hora": "19:00",
+      "salida_estimada": "21:45",
+      "lugar": "Estadio Mas Monumental (River)",
+      "direccion": "Av. Pres. Figueroa Alcorta 7597, Núñez",
+      "capacidad": 85000,
+      "importancia": "Crítica",
+      "fuente": "Songkick Buenos Aires",
+      "url": "https://www.songkick.com/es/concerts/43278584-mana-at-estadio-river-plate?utm_medium=organic&utm_source=microformat",
+      "artista": "Maná"
+    },
+    {
+      "tipo": "recital",
+      "titulo": "Slaughter To Prevail @ Groove",
+      "fecha": "2026-12-10",
+      "hora": "19:00",
+      "salida_estimada": "21:45",
+      "lugar": "Groove",
+      "direccion": "Av. Santa Fe 4389, Palermo",
+      "capacidad": 2000,
+      "importancia": "Baja",
+      "fuente": "Songkick Buenos Aires",
+      "url": "https://www.songkick.com/es/concerts/43403981-slaughter-to-prevail-at-groove?utm_medium=organic&utm_source=microformat",
+      "artista": "Slaughter To Prevail"
     }
   ]
 }
