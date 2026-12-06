@@ -1,9 +1,9 @@
 {
-  "actualizado": "2026-12-05T23:10-03:00",
+  "actualizado": "2026-12-06T08:33-03:00",
   "fuentes": {
     "Songkick Buenos Aires": {
       "ok": false,
-      "cantidad": 12,
+      "cantidad": 31,
       "error": "HTTP 406"
     },
     "Songkick Rock": {
@@ -18,30 +18,16 @@
     },
     "Songkick Movistar Arena": {
       "ok": false,
-      "cantidad": 8,
+      "cantidad": 0,
       "error": "HTTP 406"
     },
     "Fútbol (notas de prensa)": {
       "ok": true,
       "cantidad": 3,
-      "notas_leidas": 13
+      "notas_leidas": 11
     }
   },
   "eventos": [
-    {
-      "tipo": "recital",
-      "titulo": "Rata Blanca @ Movistar Arena",
-      "fecha": "2026-12-05",
-      "hora": "19:00",
-      "salida_estimada": "21:45",
-      "lugar": "Movistar Arena",
-      "direccion": "Humboldt 450, Villa Crespo",
-      "capacidad": 15000,
-      "importancia": "Alta",
-      "fuente": "Songkick Buenos Aires",
-      "url": "https://www.songkick.com/es/concerts/43200774-rata-blanca-at-movistar-arena?utm_medium=organic&utm_source=microformat",
-      "artista": "Rata Blanca"
-    },
     {
       "tipo": "futbol",
       "titulo": "River Plate vs Independiente",
