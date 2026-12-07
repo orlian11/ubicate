@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-06T23:20-03:00",
+  "actualizado": "2026-12-07T09:53-03:00",
   "fuentes": {
     "Songkick Buenos Aires": {
       "ok": false,
@@ -23,26 +23,9 @@
     },
     "Fútbol (notas de prensa)": {
       "ok": true,
-      "cantidad": 3,
-      "notas_leidas": 10
+      "cantidad": 1,
+      "notas_leidas": 9
     }
   },
-  "eventos": [
-    {
-      "tipo": "futbol",
-      "titulo": "River Plate vs Independiente",
-      "fecha": "2026-12-06",
-      "hora": "19:00",
-      "salida_estimada": "21:00",
-      "lugar": "Estadio Mas Monumental",
-      "direccion": "Av. Pres. Figueroa Alcorta 7597, Núñez",
-      "capacidad": 85000,
-      "importancia": "Crítica",
-      "fuente": "diariopopular.com.ar",
-      "url": "https://www.diariopopular.com.ar/futbol/la-liga-profesional-confirmo-los-dias-horarios-y-arbitros-las-semifinales-del-clausura-n931978",
-      "local": "River Plate",
-      "visitante": "Independiente",
-      "coincidencias": 4
-    }
-  ]
+  "eventos": []
 }
