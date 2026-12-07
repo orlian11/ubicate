@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-06T17:04-03:00",
+  "actualizado": "2026-12-06T23:20-03:00",
   "fuentes": {
     "Songkick Buenos Aires": {
       "ok": false,
@@ -24,7 +24,7 @@
     "Fútbol (notas de prensa)": {
       "ok": true,
       "cantidad": 3,
-      "notas_leidas": 11
+      "notas_leidas": 10
     }
   },
   "eventos": [
