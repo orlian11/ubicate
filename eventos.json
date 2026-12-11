@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-10T06:16-03:00",
+  "actualizado": "2026-12-11T02:33-03:00",
   "fuentes": {
     "Songkick Buenos Aires": {
       "ok": false,
@@ -18,44 +18,16 @@
     },
     "Songkick Movistar Arena": {
       "ok": false,
-      "cantidad": 8,
+      "cantidad": 0,
       "error": "HTTP 406"
     },
     "Fútbol (notas de prensa)": {
       "ok": true,
       "cantidad": 1,
-      "notas_leidas": 9
+      "notas_leidas": 11
     }
   },
   "eventos": [
-    {
-      "tipo": "recital",
-      "titulo": "Maná @ Estadio River Plate",
-      "fecha": "2026-12-10",
-      "hora": "19:00",
-      "salida_estimada": "21:45",
-      "lugar": "Estadio Mas Monumental (River)",
-      "direccion": "Av. Pres. Figueroa Alcorta 7597, Núñez",
-      "capacidad": 85000,
-      "importancia": "Crítica",
-      "fuente": "Songkick Buenos Aires",
-      "url": "https://www.songkick.com/es/concerts/43278584-mana-at-estadio-river-plate?utm_medium=organic&utm_source=microformat",
-      "artista": "Maná"
-    },
-    {
-      "tipo": "recital",
-      "titulo": "Slaughter To Prevail @ Groove",
-      "fecha": "2026-12-10",
-      "hora": "19:00",
-      "salida_estimada": "21:45",
-      "lugar": "Groove",
-      "direccion": "Av. Santa Fe 4389, Palermo",
-      "capacidad": 2000,
-      "importancia": "Baja",
-      "fuente": "Songkick Buenos Aires",
-      "url": "https://www.songkick.com/es/concerts/43403981-slaughter-to-prevail-at-groove?utm_medium=organic&utm_source=microformat",
-      "artista": "Slaughter To Prevail"
-    },
     {
       "tipo": "recital",
       "titulo": "Slayer @ Movistar Arena",
@@ -83,6 +55,34 @@
       "fuente": "Songkick Buenos Aires",
       "url": "https://www.songkick.com/es/concerts/43509533-miranda-at-movistar-arena?utm_medium=organic&utm_source=microformat",
       "artista": "Miranda!"
+    },
+    {
+      "tipo": "recital",
+      "titulo": "Miranda! @ Movistar Arena",
+      "fecha": "2026-12-18",
+      "hora": "20:00",
+      "salida_estimada": "22:45",
+      "lugar": "Movistar Arena",
+      "direccion": "Humboldt 450, Villa Crespo",
+      "capacidad": 15000,
+      "importancia": "Alta",
+      "fuente": "Songkick Buenos Aires",
+      "url": "https://www.songkick.com/es/concerts/43509552-miranda-at-movistar-arena?utm_medium=organic&utm_source=microformat",
+      "artista": "Miranda!"
+    },
+    {
+      "tipo": "recital",
+      "titulo": "Chango Spasiuk @ La Trastienda",
+      "fecha": "2026-12-18",
+      "hora": "20:00",
+      "salida_estimada": "22:45",
+      "lugar": "La Trastienda",
+      "direccion": "Balcarce 460, San Telmo",
+      "capacidad": 1000,
+      "importancia": "Baja",
+      "fuente": "Songkick Buenos Aires",
+      "url": "https://www.songkick.com/es/concerts/43510103-chango-spasiuk-at-la-trastienda?utm_medium=organic&utm_source=microformat",
+      "artista": "Chango Spasiuk, Steinar Raknes"
     }
   ]
 }
