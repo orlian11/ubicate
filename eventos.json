@@ -1,14 +1,14 @@
 {
-  "actualizado": "2026-12-11T20:02-03:00",
+  "actualizado": "2026-12-12T11:10-03:00",
   "fuentes": {
     "Songkick Buenos Aires": {
       "ok": false,
-      "cantidad": 0,
+      "cantidad": 11,
       "error": "HTTP 406"
     },
     "Songkick Rock": {
       "ok": false,
-      "cantidad": 19,
+      "cantidad": 0,
       "error": "HTTP 406"
     },
     "Songkick Latin": {
@@ -18,13 +18,13 @@
     },
     "Songkick Movistar Arena": {
       "ok": false,
-      "cantidad": 8,
+      "cantidad": 0,
       "error": "HTTP 406"
     },
     "Fútbol (notas de prensa)": {
       "ok": true,
       "cantidad": 1,
-      "notas_leidas": 11
+      "notas_leidas": 7
     }
   },
   "eventos": [
@@ -38,7 +38,7 @@
       "direccion": "Humboldt 450, Villa Crespo",
       "capacidad": 15000,
       "importancia": "Alta",
-      "fuente": "Songkick Rock",
+      "fuente": "Songkick Buenos Aires",
       "url": "https://www.songkick.com/es/concerts/43246326-slayer-at-movistar-arena?utm_medium=organic&utm_source=microformat",
       "artista": "Slayer, Kreator, Avernal"
     },
@@ -52,7 +52,7 @@
       "direccion": "Humboldt 450, Villa Crespo",
       "capacidad": 15000,
       "importancia": "Alta",
-      "fuente": "Songkick Movistar Arena",
+      "fuente": "Songkick Buenos Aires",
       "url": "https://www.songkick.com/es/concerts/43509533-miranda-at-movistar-arena?utm_medium=organic&utm_source=microformat",
       "artista": "Miranda!"
     },
@@ -66,9 +66,51 @@
       "direccion": "Humboldt 450, Villa Crespo",
       "capacidad": 15000,
       "importancia": "Alta",
-      "fuente": "Songkick Movistar Arena",
+      "fuente": "Songkick Buenos Aires",
       "url": "https://www.songkick.com/es/concerts/43509552-miranda-at-movistar-arena?utm_medium=organic&utm_source=microformat",
       "artista": "Miranda!"
+    },
+    {
+      "tipo": "recital",
+      "titulo": "Chango Spasiuk @ La Trastienda",
+      "fecha": "2026-12-18",
+      "hora": "20:00",
+      "salida_estimada": "22:45",
+      "lugar": "La Trastienda",
+      "direccion": "Balcarce 460, San Telmo",
+      "capacidad": 1000,
+      "importancia": "Baja",
+      "fuente": "Songkick Buenos Aires",
+      "url": "https://www.songkick.com/es/concerts/43510103-chango-spasiuk-at-la-trastienda?utm_medium=organic&utm_source=microformat",
+      "artista": "Chango Spasiuk, Steinar Raknes"
+    },
+    {
+      "tipo": "recital",
+      "titulo": "Miranda! @ Movistar Arena",
+      "fecha": "2026-12-19",
+      "hora": "20:00",
+      "salida_estimada": "22:45",
+      "lugar": "Movistar Arena",
+      "direccion": "Humboldt 450, Villa Crespo",
+      "capacidad": 15000,
+      "importancia": "Alta",
+      "fuente": "Songkick Buenos Aires",
+      "url": "https://www.songkick.com/es/concerts/43509689-miranda-at-movistar-arena?utm_medium=organic&utm_source=microformat",
+      "artista": "Miranda!"
+    },
+    {
+      "tipo": "recital",
+      "titulo": "Pacifica @ Groove",
+      "fecha": "2026-12-19",
+      "hora": "20:00",
+      "salida_estimada": "22:45",
+      "lugar": "Groove",
+      "direccion": "Av. Santa Fe 4389, Palermo",
+      "capacidad": 2000,
+      "importancia": "Baja",
+      "fuente": "Songkick Buenos Aires",
+      "url": "https://www.songkick.com/es/concerts/43434887-pacifica-at-groove?utm_medium=organic&utm_source=microformat",
+      "artista": "Pacifica"
     }
   ]
 }
