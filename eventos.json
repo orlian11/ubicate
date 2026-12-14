@@ -1,9 +1,9 @@
 {
-  "actualizado": "2026-12-13T18:06-03:00",
+  "actualizado": "2026-12-14T10:11-03:00",
   "fuentes": {
     "Songkick Buenos Aires": {
       "ok": false,
-      "cantidad": 11,
+      "cantidad": 12,
       "error": "HTTP 406"
     },
     "Songkick Rock": {
@@ -13,7 +13,7 @@
     },
     "Songkick Latin": {
       "ok": false,
-      "cantidad": 0,
+      "cantidad": 22,
       "error": "HTTP 406"
     },
     "Songkick Movistar Arena": {
@@ -24,7 +24,7 @@
     "Fútbol (notas de prensa)": {
       "ok": true,
       "cantidad": 1,
-      "notas_leidas": 5
+      "notas_leidas": 4
     }
   },
   "eventos": [
