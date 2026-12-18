@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-17T16:36-03:00",
+  "actualizado": "2026-12-17T21:18-03:00",
   "fuentes": {
     "Songkick Buenos Aires": {
       "ok": false,
@@ -13,7 +13,7 @@
     },
     "Songkick Latin": {
       "ok": false,
-      "cantidad": 22,
+      "cantidad": 0,
       "error": "HTTP 406"
     },
     "Songkick Movistar Arena": {
@@ -24,7 +24,7 @@
     "Fútbol (notas de prensa)": {
       "ok": true,
       "cantidad": 1,
-      "notas_leidas": 4
+      "notas_leidas": 5
     }
   },
   "eventos": [
@@ -112,7 +112,7 @@
       "url": "https://soydelmillo.com/river-en-la-liga/2026/12/14/afa-confirmo-fecha-horario-trofeo-campeones-precios-entradas/",
       "local": "River Plate",
       "visitante": "Belgrano",
-      "coincidencias": 1
+      "coincidencias": 2
     },
     {
       "tipo": "recital",
