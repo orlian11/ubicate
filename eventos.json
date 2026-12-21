@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-20T18:16-03:00",
+  "actualizado": "2026-12-21T01:44-03:00",
   "fuentes": {
     "Songkick Buenos Aires": {
       "ok": false,
@@ -18,31 +18,16 @@
     },
     "Songkick Movistar Arena": {
       "ok": false,
-      "cantidad": 0,
+      "cantidad": 8,
       "error": "HTTP 406"
     },
     "Fútbol (notas de prensa)": {
-      "ok": false,
-      "cantidad": 0,
-      "notas_leidas": 4,
-      "error": "0 partidos de clubes de la tabla"
+      "ok": true,
+      "cantidad": 1,
+      "notas_leidas": 3
     }
   },
   "eventos": [
-    {
-      "tipo": "recital",
-      "titulo": "Cardellino @ La Trastienda",
-      "fecha": "2026-12-20",
-      "hora": "19:00",
-      "salida_estimada": "21:45",
-      "lugar": "La Trastienda",
-      "direccion": "Balcarce 460, San Telmo",
-      "capacidad": 1000,
-      "importancia": "Baja",
-      "fuente": "Songkick Buenos Aires",
-      "url": "https://www.songkick.com/es/concerts/43574343-cardellino-at-la-trastienda?utm_medium=organic&utm_source=microformat",
-      "artista": "Cardellino"
-    },
     {
       "tipo": "recital",
       "titulo": "A.N.I.M.A.L. @ Groove",
@@ -72,5 +57,5 @@
       "artista": "A.N.I.M.A.L., NVLO, No Guerra"
     }
   ],
-  "aviso": "No se pudo actualizar. Se muestran datos previos de 2026-12-20T14:01-03:00."
+  "aviso": "No se pudo actualizar. Se muestran datos previos de 2026-12-20T18:16-03:00."
 }
