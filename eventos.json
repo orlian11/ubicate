@@ -1,9 +1,9 @@
 {
-  "actualizado": "2026-12-21T01:44-03:00",
+  "actualizado": "2026-12-21T11:37-03:00",
   "fuentes": {
     "Songkick Buenos Aires": {
       "ok": false,
-      "cantidad": 0,
+      "cantidad": 16,
       "error": "HTTP 406"
     },
     "Songkick Rock": {
@@ -18,13 +18,13 @@
     },
     "Songkick Movistar Arena": {
       "ok": false,
-      "cantidad": 8,
+      "cantidad": 0,
       "error": "HTTP 406"
     },
     "Fútbol (notas de prensa)": {
       "ok": true,
       "cantidad": 1,
-      "notas_leidas": 3
+      "notas_leidas": 2
     }
   },
   "eventos": [
@@ -56,6 +56,5 @@
       "url": "https://www.songkick.com/es/concerts/43503956-animal-at-groove?utm_medium=organic&utm_source=microformat",
       "artista": "A.N.I.M.A.L., NVLO, No Guerra"
     }
-  ],
-  "aviso": "No se pudo actualizar. Se muestran datos previos de 2026-12-20T18:16-03:00."
+  ]
 }
