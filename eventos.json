@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-23T22:14-03:00",
+  "actualizado": "2026-12-24T06:57-03:00",
   "fuentes": {
     "Songkick Buenos Aires": {
       "ok": false,
@@ -24,25 +24,9 @@
     "Fútbol (notas de prensa)": {
       "ok": false,
       "cantidad": 0,
-      "notas_leidas": 8,
+      "notas_leidas": 6,
       "error": "0 partidos de clubes de la tabla"
     }
   },
-  "eventos": [
-    {
-      "tipo": "recital",
-      "titulo": "A.N.I.M.A.L. @ Groove",
-      "fecha": "2026-12-23",
-      "hora": "19:00",
-      "salida_estimada": "21:45",
-      "lugar": "Groove",
-      "direccion": "Av. Santa Fe 4389, Palermo",
-      "capacidad": 2000,
-      "importancia": "Baja",
-      "fuente": "Songkick Buenos Aires",
-      "url": "https://www.songkick.com/es/concerts/43503956-animal-at-groove?utm_medium=organic&utm_source=microformat",
-      "artista": "A.N.I.M.A.L., NVLO, No Guerra"
-    }
-  ],
-  "aviso": "No se pudo actualizar. Se muestran datos previos de 2026-12-23T15:49-03:00."
+  "eventos": []
 }
