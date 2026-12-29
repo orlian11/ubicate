@@ -1,9 +1,9 @@
 {
-  "actualizado": "2026-12-29T03:29-03:00",
+  "actualizado": "2026-12-29T14:00-03:00",
   "fuentes": {
     "Songkick Buenos Aires": {
       "ok": false,
-      "cantidad": 0,
+      "cantidad": 37,
       "error": "HTTP 406"
     },
     "Songkick Rock": {
