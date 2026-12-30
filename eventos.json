@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-30T02:35-03:00",
+  "actualizado": "2026-12-30T10:52-03:00",
   "fuentes": {
     "Songkick Buenos Aires": {
       "ok": false,
@@ -13,7 +13,7 @@
     },
     "Songkick Latin": {
       "ok": false,
-      "cantidad": 24,
+      "cantidad": 0,
       "error": "HTTP 406"
     },
     "Songkick Movistar Arena": {
