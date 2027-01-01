@@ -1,5 +1,5 @@
 {
-  "actualizado": "2027-01-01T02:57-03:00",
+  "actualizado": "2027-01-01T11:49-03:00",
   "fuentes": {
     "Songkick Buenos Aires": {
       "ok": false,
@@ -8,7 +8,7 @@
     },
     "Songkick Rock": {
       "ok": false,
-      "cantidad": 18,
+      "cantidad": 0,
       "error": "HTTP 406"
     },
     "Songkick Latin": {
