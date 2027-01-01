@@ -1,9 +1,9 @@
 {
-  "actualizado": "2027-01-01T11:49-03:00",
+  "actualizado": "2027-01-01T18:37-03:00",
   "fuentes": {
     "Songkick Buenos Aires": {
       "ok": false,
-      "cantidad": 0,
+      "cantidad": 39,
       "error": "HTTP 406"
     },
     "Songkick Rock": {
@@ -24,7 +24,7 @@
     "Fútbol (notas de prensa)": {
       "ok": false,
       "cantidad": 0,
-      "notas_leidas": 2,
+      "notas_leidas": 4,
       "error": "0 partidos de clubes de la tabla"
     }
   },
